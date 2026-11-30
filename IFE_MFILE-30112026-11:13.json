@@ -1,0 +1,20 @@
+{
+    "meta": {
+        "date": "30/11/2026 UTC",
+        "time": "11:13",
+        "title": "IFE_MFILE",
+        "commit_message": "Fix critical property assignment for CROCOSuperconductingTFCoil \\(#4645\\) CITATION.cff CODEOWNERS CODE_OF_CONDUCT.md CONTRIBUTING.md LICENSE.txt README.md documentation examples mkdocs.yml postBuild process process-tracking-data pyproject.toml tests tracking Fix critical property assignment for CROCOSuperconductingTFCoil CITATION.cff CODEOWNERS CODE_OF_CONDUCT.md CONTRIBUTING.md LICENSE.txt README.md documentation examples mkdocs.yml postBuild process process-tracking-data pyproject.toml tests tracking Add CroCo superconductor limits and update critical current calculations CITATION.cff CODEOWNERS CODE_OF_CONDUCT.md CONTRIBUTING.md LICENSE.txt README.md documentation examples mkdocs.yml postBuild process process-tracking-data pyproject.toml tests tracking Refactor test_croco_limits_forward_operating_strand_current to update coil parameters ",
+        "commit_hash": "2f3d2c5967a73ec6fcd06179e7b65baf736cbe9f"
+    },
+    "tracking": {
+        "p_blkt_nuclear_heat_total_mw": 1927.224933251759,
+        "life_div_fpy": 0.0,
+        "p_plant_electric_gross_mw": 1141.1200262674888,
+        "p_fusion_total_mw": 2012.5573655511266,
+        "cdirt": 2593.4360655623063,
+        "process_runtime": 0.025038480758666992,
+        "p_plant_electric_net_mw": 1000.04361704364,
+        "pflux_fw_neutron_mw": 8.900321581918323,
+        "concost": 4132.724657145665
+    }
+}
