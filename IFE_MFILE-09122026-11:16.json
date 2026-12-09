@@ -1,0 +1,20 @@
+{
+    "meta": {
+        "time": "11:16",
+        "date": "09/12/2026 UTC",
+        "title": "IFE_MFILE",
+        "commit_message": "Add plasma fusion reactivity profile plotting functionality \\(#4758\\) CITATION.cff CODEOWNERS CODE_OF_CONDUCT.md CONTRIBUTING.md LICENSE.txt README.md documentation examples mkdocs.yml postBuild process process-tracking-data pyproject.toml tests tracking Add plasma fusion reactivity profile plotting functionality CITATION.cff CODEOWNERS CODE_OF_CONDUCT.md CONTRIBUTING.md LICENSE.txt README.md documentation examples mkdocs.yml postBuild process process-tracking-data pyproject.toml tests tracking Refactor fusion reactivity plotting: adjust axis positions and enhance visualization with volume-averaged reactivity lines CITATION.cff CODEOWNERS CODE_OF_CONDUCT.md CONTRIBUTING.md LICENSE.txt README.md documentation examples mkdocs.yml postBuild process process-tracking-data pyproject.toml tests tracking Enhance fusion rate density profile plotting: update text formatting and adjust panel positions for improved visualization ",
+        "commit_hash": "b9df85d3639bf043d32096e8575ec83ae71d8e71"
+    },
+    "tracking": {
+        "p_plant_electric_gross_mw": 1141.1200262674888,
+        "p_fusion_total_mw": 2012.5573655511266,
+        "process_runtime": 0.024220705032348633,
+        "p_blkt_nuclear_heat_total_mw": 1927.224933251759,
+        "concost": 4132.724657145665,
+        "p_plant_electric_net_mw": 1000.04361704364,
+        "cdirt": 2593.4360655623063,
+        "pflux_fw_neutron_mw": 8.900321581918323,
+        "life_div_fpy": 0.0
+    }
+}
