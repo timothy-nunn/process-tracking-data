@@ -1,0 +1,20 @@
+{
+    "meta": {
+        "time": "15:10",
+        "date": "09/12/2026 UTC",
+        "title": "IFE_MFILE",
+        "commit_message": "icc = 1 not required in eval tests \\(#4795\\) ",
+        "commit_hash": "0df1953254d1142e7a5329d01e43adddcefabbc3"
+    },
+    "tracking": {
+        "concost": 4132.724657145665,
+        "p_fusion_total_mw": 2012.5573655511266,
+        "process_runtime": 0.024434566497802734,
+        "p_plant_electric_gross_mw": 1141.1200262674888,
+        "pflux_fw_neutron_mw": 8.900321581918323,
+        "p_blkt_nuclear_heat_total_mw": 1927.224933251759,
+        "p_plant_electric_net_mw": 1000.04361704364,
+        "cdirt": 2593.4360655623063,
+        "life_div_fpy": 0.0
+    }
+}
