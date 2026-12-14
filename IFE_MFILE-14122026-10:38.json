@@ -1,0 +1,20 @@
+{
+    "meta": {
+        "time": "10:38",
+        "date": "14/12/2026 UTC",
+        "title": "IFE_MFILE",
+        "commit_message": "Remove shield wrappers \\(#4799\\) ",
+        "commit_hash": "5354805d86b5787a0b904f3f9cd60c3a3526a752"
+    },
+    "tracking": {
+        "process_runtime": 0.0420529842376709,
+        "p_fusion_total_mw": 2012.5573655511266,
+        "p_plant_electric_net_mw": 1000.04361704364,
+        "concost": 4132.724657145665,
+        "p_blkt_nuclear_heat_total_mw": 1927.224933251759,
+        "pflux_fw_neutron_mw": 8.900321581918323,
+        "life_div_fpy": 0.0,
+        "cdirt": 2593.4360655623063,
+        "p_plant_electric_gross_mw": 1141.1200262674888
+    }
+}
