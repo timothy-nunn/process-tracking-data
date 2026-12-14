@@ -1,0 +1,20 @@
+{
+    "meta": {
+        "date": "14/12/2026 UTC",
+        "time": "10:30",
+        "title": "IFE_MFILE",
+        "commit_message": "Improve FW refactor \\(#4801\\) CITATION.cff CODEOWNERS CODE_OF_CONDUCT.md CONTRIBUTING.md LICENSE.txt README.md documentation examples mkdocs.yml postBuild process process-tracking-data pyproject.toml tests tracking Use pure functions in FW run CITATION.cff CODEOWNERS CODE_OF_CONDUCT.md CONTRIBUTING.md LICENSE.txt README.md documentation examples mkdocs.yml postBuild process process-tracking-data pyproject.toml tests tracking Remove FW thin wrappers CITATION.cff CODEOWNERS CODE_OF_CONDUCT.md CONTRIBUTING.md LICENSE.txt README.md documentation examples mkdocs.yml postBuild process process-tracking-data pyproject.toml tests tracking Split fw_temp into more pure functions CITATION.cff CODEOWNERS CODE_OF_CONDUCT.md CONTRIBUTING.md LICENSE.txt README.md documentation examples mkdocs.yml postBuild process process-tracking-data pyproject.toml tests tracking fw changes from draft branch --------- Co-authored-by: james \\<81617086+je-cook@users.noreply.github.com\\> ",
+        "commit_hash": "385e622d57f3953585a2b5856f9c07faaa2537ea"
+    },
+    "tracking": {
+        "life_div_fpy": 0.0,
+        "p_plant_electric_gross_mw": 1141.1200262674888,
+        "concost": 4132.724657145665,
+        "process_runtime": 0.0339198112487793,
+        "pflux_fw_neutron_mw": 8.900321581918323,
+        "p_fusion_total_mw": 2012.5573655511266,
+        "cdirt": 2593.4360655623063,
+        "p_blkt_nuclear_heat_total_mw": 1927.224933251759,
+        "p_plant_electric_net_mw": 1000.04361704364
+    }
+}
